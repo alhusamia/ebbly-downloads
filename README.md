@@ -21,14 +21,15 @@ safe with one button. Your files stay as they are. It is free, needs no account,
 
 This is Ebbly's download page: the app, its release notes, and the place to report a problem.
 
-## Current release: Ebbly 1.11.0
+## Current release: Ebbly 1.11.1
 
-[**Download Ebbly 1.11.0 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.11.0/Ebbly-1.11.0.dmg) (21.5 MB, Apple Silicon, macOS 26 or later)
+[**Download Ebbly 1.11.1 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.11.1/Ebbly-1.11.1.dmg) (21.6 MB, Apple Silicon, macOS 26 or later)
 
-- **More to choose from.** Old wallpaper videos, earlier versions of documents and unused Docker volumes. Nothing is chosen in advance.
-- **Open ports.** See which programs wait for connections, and quit them.
-- **At a glance.** Free space, processor or memory in the menu bar, and a notice when your Mac needs attention.
-- **Remove Ebbly**, in Settings, shows what goes back and what stays before you confirm.
+- **Extra copies of apps.** Finds an old download or a copy on the Desktop that macOS could open instead of the app you installed. You
+  choose which ones go to the Trash; the apps in Applications stay.
+
+New in 1.11: old wallpaper videos, earlier versions of documents and unused Docker volumes to choose from, open ports, a reading in the
+menu bar, and **Remove Ebbly** in Settings.
 
 The app is signed with a Developer ID and checked by Apple (notarized). [All releases](https://github.com/alhusamia/ebbly-downloads/releases)
 
@@ -52,13 +53,13 @@ The app is signed with a Developer ID and checked by Apple (notarized). [All rel
 2. Open Ebbly. macOS asks once whether to open an app from the internet: click **Open**.
 3. Some tools ask for Full Disk Access, and Ebbly says why first. Without it, some folders are not counted.
 
-**Updating from 1.10.0 or earlier?** Download 1.11.0 by hand this once, because the update key is new. If Ebbly still asks for Full Disk
+**Updating from 1.10.0 or earlier?** Download the current release by hand this once, because the update key is new. If Ebbly still asks for Full Disk
 Access after that, remove it from that list in System Settings and add it again. Later versions arrive through **Check for Updates**.
 
 **Used Ebbly 3.0 or SpaceClean before?** Follow [Moving from the old Ebbly](Moving-from-SpaceClean.md) first.
 
-To check your download, put `Ebbly-1.11.0.dmg` and `Ebbly-1.11.0.dmg.sha256` in one folder and run
-`shasum -a 256 -c Ebbly-1.11.0.dmg.sha256`. It prints `OK`.
+To check your download, put `Ebbly-1.11.1.dmg` and `Ebbly-1.11.1.dmg.sha256` in one folder and run
+`shasum -a 256 -c Ebbly-1.11.1.dmg.sha256`. It prints `OK`.
 
 ## Help and problems
 
