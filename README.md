@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/macOS-26%20or%20later-2c4468" alt="macOS 26 or later">
   <img src="https://img.shields.io/badge/Apple%20Silicon-only-2c4468" alt="Apple Silicon only">
   <img src="https://img.shields.io/badge/price-free-c49a5b" alt="Free">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c49a5b" alt="MIT License"></a>
 </p>
 
 <p align="center">
@@ -100,7 +101,13 @@ Trash and quits.
    Run the last line only after step 1: that folder holds the settings Ebbly puts back.
 6. **Remove Full Disk Access:** System Settings > Privacy & Security > Full Disk Access, select Ebbly and press the minus button.
 
+## License
+
+Ebbly is released under the [MIT License](LICENSE): you may use, copy, change and share the app, also commercially, as long as the
+copyright and license text stay with it. It comes without any warranty. The license in other languages, for reference:
+[Português](LICENSE.pt-BR.md) · [Español](LICENSE.es.md) · [Français](LICENSE.fr.md) · [Deutsch](LICENSE.de.md) · [العربية](LICENSE.ar.md)
+
 ---
 
-© 2026 Ebbly · Designed by Yazan Alhusamia · [Licence](LICENSE) · [Notices](NOTICE). Based on
+© 2026 Ebbly · Designed by Yazan Alhusamia · [MIT License](LICENSE) · [Notices](NOTICE). Based on
 [MacSpace](https://github.com/1architect/macspace-releases) by 1architect. macOS is a trademark of Apple Inc.
