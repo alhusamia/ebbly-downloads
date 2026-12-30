@@ -21,15 +21,18 @@ safe with one button. Your files stay as they are. It is free, needs no account,
 
 This is Ebbly's download page: the app, its release notes, and the place to report a problem.
 
-## Current release: Ebbly 1.11.1
+## Current release: Ebbly 1.12.0
 
-[**Download Ebbly 1.11.1 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.11.1/Ebbly-1.11.1.dmg) (21.6 MB, Apple Silicon, macOS 26 or later)
+[**Download Ebbly 1.12.0 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.12.0/Ebbly-1.12.0.dmg) (22.1 MB, Apple Silicon, macOS 26 or later)
 
-- **Extra copies of apps.** Finds an old download or a copy on the Desktop that macOS could open instead of the app you installed. You
-  choose which ones go to the Trash; the apps in Applications stay.
+- **A live menu bar panel.** The processor, graphics, memory, chip temperature and network, each with its last minute as a moving graph,
+  then the battery and the busiest apps. Health shows the same graphs larger, with the speed of the disk.
+- **Your disk in bubbles.** Space shows each folder as a glass bubble in water, as large as what it holds. Open one to dive into it, and
+  go back to come out again.
+- **Smoother.** Pages open at once and whole, and Back returns to the page you came from.
 
-New in 1.11: old wallpaper videos, earlier versions of documents and unused Docker volumes to choose from, open ports, a reading in the
-menu bar, and **Remove Ebbly** in Settings.
+For the graphs, Ebbly reads these figures every 5 seconds while its icon is in the menu bar. They stay in memory on your Mac, and turning
+Health off in Settings > Modules stops it. [Privacy](PRIVACY.md) has the details.
 
 The app is signed with a Developer ID and checked by Apple (notarized). [All releases](https://github.com/alhusamia/ebbly-downloads/releases)
 
@@ -44,8 +47,13 @@ The app is signed with a Developer ID and checked by Apple (notarized). [All rel
 | <img src="images/SystemData.webp" alt="The System Data page: a chart of what fills System Data and the Free button" width="400"> | <img src="images/Protection.webp" alt="The Protection section: cards for Malware scan, Firewall, Network activity, Debloat and Siri" width="400"> |
 | **Applications: uninstall and update** | **Media: photos, copies and large files** |
 | <img src="images/Applications.webp" alt="The Applications section: cards for Extensions, Startup items, Uninstaller and Updates" width="400"> | <img src="images/Media.webp" alt="The Media section: Duplicate files, Large and old files and Photos" width="400"> |
-| **Space: your whole disk as a map** | **Menu bar: one click away** |
-| <img src="images/Space.webp" alt="The Disk map: blocks sized by the space each folder takes" width="400"> | <img src="images/MenuBar.webp" alt="Ebbly's menu bar panel: what can be freed, the disk and each section" width="200"> |
+| **Space: your whole disk in bubbles** | **Health: your Mac, live** |
+| <img src="images/Space.webp" alt="The Disk map: each folder a glass bubble floating in water, as large as the space it takes" width="400"> | <img src="images/Health.webp" alt="The Health page: live graphs of the processor, graphics, memory, chip temperature, network and disk" width="400"> |
+
+<p align="center">
+  <img src="images/MenuBar.webp" alt="Ebbly's menu bar panel: live graphs, the battery, the busiest apps and the Free button" width="300"><br>
+  <b>Menu bar: your Mac, live, one click away</b>
+</p>
 
 ## Install
 
@@ -58,8 +66,8 @@ Access after that, remove it from that list in System Settings and add it again.
 
 **Used Ebbly 3.0 or SpaceClean before?** Follow [Moving from the old Ebbly](Moving-from-SpaceClean.md) first.
 
-To check your download, put `Ebbly-1.11.1.dmg` and `Ebbly-1.11.1.dmg.sha256` in one folder and run
-`shasum -a 256 -c Ebbly-1.11.1.dmg.sha256`. It prints `OK`.
+To check your download, put `Ebbly-1.12.0.dmg` and `Ebbly-1.12.0.dmg.sha256` in one folder and run
+`shasum -a 256 -c Ebbly-1.12.0.dmg.sha256`. It prints `OK`.
 
 ## Help and problems
 
