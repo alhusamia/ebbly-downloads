@@ -114,5 +114,5 @@ copyright and license text stay with it. It comes without any warranty. The lice
 
 ---
 
-© 2026 Ebbly · Designed by Yazan Alhusamia · [MIT License](LICENSE) · [Notices](NOTICE). Based on
-[MacSpace](https://github.com/1architect/macspace-releases) by 1architect. macOS is a trademark of Apple Inc.
+© 2026 Ebbly · Designed by Yazan Alhusamia · [MIT License](LICENSE) · [Notices](NOTICE).
+macOS is a trademark of Apple Inc.

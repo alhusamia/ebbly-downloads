@@ -1,24 +1,22 @@
 Ebbly
 Copyright (c) 2026 Yazan Alhusamia
-
-Ebbly is based on MacSpace (https://github.com/1architect/macspace-releases),
-Copyright (c) 2026 1architect.
+Portions copyright (c) 2026 1architect
 
 Ebbly is released under the MIT License. See the LICENSE file.
 
-MacSpace is not affiliated with or endorsed by Apple Inc. Apple, macOS, Siri
+Ebbly is not affiliated with or endorsed by Apple Inc. Apple, macOS, Siri
 and Apple Intelligence are trademarks of Apple Inc. Other names are the
-property of their owners. MacSpace uses these names only to say what it works
+property of their owners. Ebbly uses these names only to say what it works
 with.
 
 Third-party software
 --------------------
 
-MacSpace bundles Sparkle (https://github.com/sparkle-project/Sparkle), the
+Ebbly bundles Sparkle (https://github.com/sparkle-project/Sparkle), the
 framework that checks for and installs updates. Sparkle is distributed under
 its own license, which also covers the components bundled with it (bsdiff,
 sais-lite, ed25519 and SUSignatureVerifier). The license text below is copied
-from the Sparkle source that MacSpace is built with.
+from the Sparkle source that Ebbly is built with.
 
 Ebbly also includes libyara 4.5.8 (https://github.com/VirusTotal/yara),
 the engine that runs Apple's malware rules for the Malware scan, built from
@@ -34,7 +32,7 @@ available under the Public Domain Dedication and License v1.0
 and change it without conditions. The list in this version is dated
 2026-10-28. Ebbly never downloads it.
 
-MacSpace uses no other third-party code. It links the frameworks that ship
+Ebbly uses no other third-party code. It links the frameworks that ship
 with macOS, which Apple licenses separately.
 
 --------------------------------------------------------------------------
