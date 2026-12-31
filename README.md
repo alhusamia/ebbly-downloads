@@ -22,14 +22,17 @@ safe with one button. Your files stay as they are. It is free, needs no account,
 
 This is Ebbly's download page: the app, its release notes, and the place to report a problem.
 
-## Current release: Ebbly 1.12.2
+## Current release: Ebbly 1.13.0
 
-[**Download Ebbly 1.12.2 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.12.2/Ebbly-1.12.2.dmg) (22.1 MB, Apple Silicon, macOS 26 or later)
+[**Download Ebbly 1.13.0 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.13.0/Ebbly-1.13.0.dmg) (23.6 MB, Apple Silicon, macOS 26 or later)
 
-- **The menu bar panel opens on your screen.** With Ebbly's window open, clicking its icon over a full screen app opened the panel on another
-  desktop. It now opens in front of you, and Free asks its question inside the panel.
-- **Quiet updates.** When a new version is ready, you see a small dot on the menu bar icon, a line in the panel and on Home, and at most one
-  silent notification. The update window opens when you click.
+- **Block apps.** In Protection > Firewall, turn on rules, block the apps you choose there or in Network activity, then turn on **Block apps**.
+  All of it is off until you turn it on. macOS asks you once to allow Ebbly Firewall, and Ebbly opens the right list in System Settings for you.
+- **Private.** Ebbly sees which app connects and where, not what it sends. Nothing leaves your Mac.
+- **With other firewalls.** Ebbly tells you when another one is on. An app then connects only if both allow it.
+
+Turning blocking on can cut downloads and calls that are open, and it is no protection against malware. [Security](SECURITY.md) says how it
+works, what it can't do, and what is not tested yet.
 
 New in 1.12:
 
@@ -39,6 +42,7 @@ New in 1.12:
   go back to come out again.
 - **Smoother.** Pages open at once and whole, and Back returns to the page you came from.
 - **Lighter on your Mac.** Ebbly checks the disk less often, and stops reading your Mac while you use another app.
+- **Quiet updates.** A small dot on the menu bar icon and at most one silent notification tell you about a new version.
 
 For the graphs, Ebbly reads these figures every 5 seconds while its icon is in the menu bar. They stay in memory on your Mac, and turning
 Health off in Settings > Modules stops it. [Privacy](PRIVACY.md) has the details.
@@ -75,8 +79,8 @@ Access after that, remove it from that list in System Settings and add it again.
 
 **Used Ebbly 3.0 or SpaceClean before?** Follow [Moving from the old Ebbly](Moving-from-SpaceClean.md) first.
 
-To check your download, put `Ebbly-1.12.2.dmg` and `Ebbly-1.12.2.dmg.sha256` in one folder and run
-`shasum -a 256 -c Ebbly-1.12.2.dmg.sha256`. It prints `OK`.
+To check your download, put `Ebbly-1.13.0.dmg` and `Ebbly-1.13.0.dmg.sha256` in one folder and run
+`shasum -a 256 -c Ebbly-1.13.0.dmg.sha256`. It prints `OK`.
 
 ## Help and problems
 
@@ -95,7 +99,7 @@ Trash and quits.
 **By hand:**
 
 1. **Undo what Ebbly changed.** In **Debloat**, press **Turn all back on**. If you switched Apple Intelligence off, switch it on in
-   **Siri & Apple Intelligence**. In **Firewall**, unblock your addresses.
+   **Siri & Apple Intelligence**. In **Firewall**, turn off **Block apps** and unblock your addresses.
 2. **Remove the profile**, if there is one: System Settings > General > Device Management, select **Ebbly: policies** and remove it.
 3. **Quit Ebbly** and remove its helper: switch Ebbly off under System Settings > General > Login Items & Extensions, or run
    `/Applications/Ebbly.app/Contents/MacOS/MacSpaceCli helper --unregister` before you delete the app.
