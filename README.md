@@ -22,9 +22,14 @@ safe with one button. Your files stay as they are. It is free, needs no account,
 
 This is Ebbly's download page: the app, its release notes, and the place to report a problem.
 
-## Current release: Ebbly 1.12.0
+## Current release: Ebbly 1.12.1
 
-[**Download Ebbly 1.12.0 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.12.0/Ebbly-1.12.0.dmg) (22.1 MB, Apple Silicon, macOS 26 or later)
+[**Download Ebbly 1.12.1 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.12.1/Ebbly-1.12.1.dmg) (22.1 MB, Apple Silicon, macOS 26 or later)
+
+- **Lighter on your Mac.** Coming back to Ebbly after more than ten minutes checked the whole disk again. A check now lasts half an hour,
+  and Ebbly stops reading your Mac again while you use another app, unless something is still changing.
+
+New in 1.12:
 
 - **A live menu bar panel.** The processor, graphics, memory, chip temperature and network, each with its last minute as a moving graph,
   then the battery and the busiest apps. Health shows the same graphs larger, with the speed of the disk.
@@ -67,8 +72,8 @@ Access after that, remove it from that list in System Settings and add it again.
 
 **Used Ebbly 3.0 or SpaceClean before?** Follow [Moving from the old Ebbly](Moving-from-SpaceClean.md) first.
 
-To check your download, put `Ebbly-1.12.0.dmg` and `Ebbly-1.12.0.dmg.sha256` in one folder and run
-`shasum -a 256 -c Ebbly-1.12.0.dmg.sha256`. It prints `OK`.
+To check your download, put `Ebbly-1.12.1.dmg` and `Ebbly-1.12.1.dmg.sha256` in one folder and run
+`shasum -a 256 -c Ebbly-1.12.1.dmg.sha256`. It prints `OK`.
 
 ## Help and problems
 
