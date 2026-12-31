@@ -22,12 +22,14 @@ safe with one button. Your files stay as they are. It is free, needs no account,
 
 This is Ebbly's download page: the app, its release notes, and the place to report a problem.
 
-## Current release: Ebbly 1.12.1
+## Current release: Ebbly 1.12.2
 
-[**Download Ebbly 1.12.1 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.12.1/Ebbly-1.12.1.dmg) (22.1 MB, Apple Silicon, macOS 26 or later)
+[**Download Ebbly 1.12.2 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.12.2/Ebbly-1.12.2.dmg) (22.1 MB, Apple Silicon, macOS 26 or later)
 
-- **Lighter on your Mac.** Coming back to Ebbly after more than ten minutes checked the whole disk again. A check now lasts half an hour,
-  and Ebbly stops reading your Mac again while you use another app, unless something is still changing.
+- **The menu bar panel opens on your screen.** With Ebbly's window open, clicking its icon over a full screen app opened the panel on another
+  desktop. It now opens in front of you, and Free asks its question inside the panel.
+- **Quiet updates.** When a new version is ready, you see a small dot on the menu bar icon, a line in the panel and on Home, and at most one
+  silent notification. The update window opens when you click.
 
 New in 1.12:
 
@@ -36,6 +38,7 @@ New in 1.12:
 - **Your disk in bubbles.** Space shows each folder as a glass bubble in water, as large as what it holds. Open one to dive into it, and
   go back to come out again.
 - **Smoother.** Pages open at once and whole, and Back returns to the page you came from.
+- **Lighter on your Mac.** Ebbly checks the disk less often, and stops reading your Mac while you use another app.
 
 For the graphs, Ebbly reads these figures every 5 seconds while its icon is in the menu bar. They stay in memory on your Mac, and turning
 Health off in Settings > Modules stops it. [Privacy](PRIVACY.md) has the details.
@@ -72,8 +75,8 @@ Access after that, remove it from that list in System Settings and add it again.
 
 **Used Ebbly 3.0 or SpaceClean before?** Follow [Moving from the old Ebbly](Moving-from-SpaceClean.md) first.
 
-To check your download, put `Ebbly-1.12.1.dmg` and `Ebbly-1.12.1.dmg.sha256` in one folder and run
-`shasum -a 256 -c Ebbly-1.12.1.dmg.sha256`. It prints `OK`.
+To check your download, put `Ebbly-1.12.2.dmg` and `Ebbly-1.12.2.dmg.sha256` in one folder and run
+`shasum -a 256 -c Ebbly-1.12.2.dmg.sha256`. It prints `OK`.
 
 ## Help and problems
 
