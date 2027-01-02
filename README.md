@@ -22,9 +22,14 @@ safe with one button. Your files stay as they are. It is free, needs no account,
 
 This is Ebbly's download page: the app, its release notes, and the place to report a problem.
 
-## Current release: Ebbly 1.13.0
+## Current release: Ebbly 1.13.1
 
-[**Download Ebbly 1.13.0 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.13.0/Ebbly-1.13.0.dmg) (23.6 MB, Apple Silicon, macOS 26 or later)
+[**Download Ebbly 1.13.1 for Mac**](https://github.com/alhusamia/ebbly-downloads/releases/download/v1.13.1/Ebbly-1.13.1.dmg) (23.8 MB, Apple Silicon, macOS 26 or later)
+
+- **Faster Free, with real progress.** The main Free goes straight from one tool to the next, and its bar follows the space your Mac really
+  gains. Every item is still checked just before it is deleted.
+
+New in 1.13.0:
 
 - **Block apps.** In Protection > Firewall, turn on rules, block the apps you choose there or in Network activity, then turn on **Block apps**.
   All of it is off until you turn it on. macOS asks you once to allow Ebbly Firewall, and Ebbly opens the right list in System Settings for you.
@@ -79,8 +84,8 @@ Access after that, remove it from that list in System Settings and add it again.
 
 **Used Ebbly 3.0 or SpaceClean before?** Follow [Moving from the old Ebbly](Moving-from-SpaceClean.md) first.
 
-To check your download, put `Ebbly-1.13.0.dmg` and `Ebbly-1.13.0.dmg.sha256` in one folder and run
-`shasum -a 256 -c Ebbly-1.13.0.dmg.sha256`. It prints `OK`.
+To check your download, put `Ebbly-1.13.1.dmg` and `Ebbly-1.13.1.dmg.sha256` in one folder and run
+`shasum -a 256 -c Ebbly-1.13.1.dmg.sha256`. It prints `OK`.
 
 ## Help and problems
 
